@@ -20,8 +20,7 @@ Here you can find business goals, user stories, and architecture details for the
 <hr data-start="623" data-end="626">
 <h2 data-start="628" data-end="649">🧱 Project Summary</h2>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-Item | Description
--- | --
+
 
 
 </div></div><!--EndFragment-->
