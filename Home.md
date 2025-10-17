@@ -7,5 +7,5 @@ Here you’ll find business goals, epics, user stories, architecture, QA strateg
 
 > ## [🎯 Business Goals](https://github.com/AlexLeliuk/Devpulse-/wiki/Business-Goals)
 > ## [🧩 Epic & User Story Map](https://github.com/AlexLeliuk/Devpulse-/wiki/User-Story-Map)
-> ## 🏗️ Architecture
+> ## [🏗️ Architecture](wiki/Architecture)
 > ## 📈 Test Strategy
