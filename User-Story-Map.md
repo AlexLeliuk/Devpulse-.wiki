@@ -1,11 +1,11 @@
 
-# 🗺️ User Story Map — Web Platform
+🗺️ User Story Map — Web Platform
 
-🎯 Goal
+# 🎯 Goal
 As a user, I want to register, purchase a license, and manage my account easily on the platform.
 
 
-🧩 Activities Overview
+# 🧩 Activities Overview
 | **Activity**             | **Description**                                  |
 | ------------------------ | ------------------------------------------------ |
 | **1. Sign Up / Sign In** | Account creation and authentication flow.        |
@@ -14,7 +14,7 @@ As a user, I want to register, purchase a license, and manage my account easily 
 | **4. Manage Account**    | Managing user profile and active licenses.       |
 | **5. Get Support**       | Accessing help materials and contacting support. |
 
-🧱 User Story Map
+# 🧱 User Story Map
 | **Activity**          | **User Stories**                                                                                                                                                                                            | **Priority** | **Notes**                      |
 | --------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | ------------------------------ |
 | **Sign Up / Sign In** | - As a new user, I can create an account with email and password.<br>- As a user, I can verify my email.<br>- As a returning user, I can sign in.<br>- As a user, I can reset my password.                  | 🟩 High      | Core onboarding flow           |
