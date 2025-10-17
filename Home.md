@@ -22,11 +22,7 @@ Here you can find business goals, user stories, and architecture details for the
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
 Item | Description
 -- | --
-Project Name | Web Platform
-Type | SaaS / Licensing & Subscription Management
-Target Users | Business clients, Admins, Individual users
-Core Features | Sign up / License purchase / Account management
-Current Phase | MVP Development
+
 
 </div></div><!--EndFragment-->
 </body>
