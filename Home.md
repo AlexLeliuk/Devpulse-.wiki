@@ -1,15 +1,13 @@
-Home
-├── Business Goals
-├── Epics & User Stories
-│   ├── User Story Map
-│   └── Sign Up Flow
-├── Architecture
-│   ├── Frontend
-│   └── Backend
-├── QA
-│   ├── Test Strategy
-│   └── Test Cases
-└── DevOps
-    ├── Deployment
-    └── CI/CD Pipeline
+Web Platform — Project Wiki
 
+Welcome to the Web Platform Wiki — a central hub for all project documentation.
+Here you can find business goals, user stories, and architecture details for the product.
+
+🧭 Table of Contents
+📈 Product Documentation
+
+Business Goals
+
+User Story Map
+
+Architecture
