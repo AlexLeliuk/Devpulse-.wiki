@@ -1,0 +1,4 @@
+Web Platform — Project Wiki
+
+Welcome to the official documentation for the Web Platform project.
+Here you’ll find business goals, epics, user stories, architecture, QA strategy, and release information — all in one place.
