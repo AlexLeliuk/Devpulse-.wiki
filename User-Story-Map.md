@@ -15,7 +15,7 @@ As a user, I want to register, purchase a license, and manage my account easily 
 | **5. Get Support**       | Accessing help materials and contacting support. |
 
 # 🧱 User Story Map
-| **Epic**          | **User Stories**                                                                                                                                                                                            | **Priority** | **Notes**                      |
+| **Epic**          | **User Stories**                                                                                                                                                                                            |   **Priority**   | **Notes**                      |
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------- | ------------------------- |
 | **Sign Up / Sign In** | - As a new user, I can create an account with email and password.<br>- As a user, I can verify my email.<br>- As a returning user, I can sign in.<br>- As a user, I can reset my password.                  | 🟩 High<br>🟨 Medium<br>🟨 Medium<br>🟨 Medium      | Core onboarding flow           |
 | **Browse Plans**      | - As a user, I can view all available plans.<br>- As a user, I can compare plan features.<br>- As a user, I can filter plans by duration or price.                                                          | 🟨 Medium     | Add filters in later iteration |
