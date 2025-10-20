@@ -57,6 +57,7 @@
 | | User Management | As a Tenant Admin, I can add and remove users in my organization. | High |
 | | User Management | As a CEDDIE Admin, I can generate invitation links to onboard new users securely. | High |
 | | User Management | As a Tenant Admin, I can assign roles to users for proper access control. | High |
+| | User Management | As a Tenant Admin, I can enable researcher role. | High |
 | | Branding | As a Tenant Admin, I can brand the tenant interface with custom visuals and style. | Medium |
 | | Project Lifecycle | As a Tenant Admin, I can create new projects within my tenant. | Low |
 | | Project Lifecycle | As a Tenant Admin, I can view project details. | Low |
@@ -79,3 +80,40 @@
 | | Evaluation | As a Tenant Trainee, I can track my results to monitor progress. | High |
 | **Research & Evaluation (Tenant Researcher Portal)** | Authentication | As a Tenant Researcher, I can sign in to Tenant Researcher Portal to view training projects and results for data analysis | High |
 
+# 🧭 User Story Map — CEDDIE Platform 2
+
+| **Epic** | **User Story** | **Priority** |
+|------------------|-------------------|-----------|
+| **System Administration (CEDDIE Admin Portal)** | Sign in to CEDDIE admin portal. | High |
+| | Create tenants to onboard new organizations. | High |
+| | Generate invitation links for new organizations. | High |
+| | Configure SSO/IDP to manage authentication. | Medium |
+| | Deactivate tenants to control access. | Medium |
+| | View tenant statistics for monitoring usage. | Medium |
+| | Generate invoices to handle billing. | High |
+| | Set tenant seats to define license limits. | High |
+| | Perform refunds when necessary. | Medium |
+| | Generate promo codes to provide discounts. | Low |
+| **Tenant Portal** | Sign in to Tenant Portal. | High |
+| | Recover the password. | Low |
+| | Add and remove users. | High |
+| | Generate invitation links for new users. | High |
+| | Assign roles to users. | High |
+| | Enable researcher role. | High |
+| | Brand tenant interface. | Medium |
+| | Create new projects (Admin role). | Low |
+| | View project details (Admin role). | Low |
+| | Update existing project information (Admin role). | Low |
+| | Delete projects (Admin role). | Low |
+| | Create, view, update and delete projects (Designer role). | High |
+| | Add project details (Designer role). | High |
+| | Create questionnaires for data collection (Designer role). | High |
+| | Select a role model from catalog (Designer role). | High |
+| | Integrate AI-powered algorithms (Designer role). | High |
+| | Analyze collected results (Designer role). | High |
+| | Export reports from projects (Designer role). | Medium |
+| | Complete gap analysis (Trainee role). | High |
+| | Record Audio for the answers (Trainee role). | Medium |
+| | Edit transcriptions for accuracy (Trainee role). | Medium |
+| | Track trainee results and progress (Trainee role). | High |
+| | View training projects and results (Researcher role). | High |
