@@ -1,45 +1,5 @@
 # 🧭 User Story Map — CEDDIE Platform
 
-| **Activity** | **Epic** | **User Story** | **Role** |
-|---------------|-----------|----------------|-----------|
-| **System Administration (CEDDIE Admin Portal)** | Tenant Management | Create tenants to onboard new organizations | CEDDIE Admin |
-| | Tenant Management | Deactivate tenants to control access | CEDDIE Admin |
-| | Tenant Management | View tenant statistics for monitoring usage | CEDDIE Admin |
-| | Billing & Access | Generate invoices to handle billing | CEDDIE Admin |
-| | Billing & Access | Generate promo codes to provide discounts | CEDDIE Admin |
-| | Billing & Access | Set tenant seats to define license limits | CEDDIE Admin |
-| | Billing & Access | Perform refunds when necessary | CEDDIE Admin |
-| | Access & Security | Configure SSO/IDP to manage authentication | CEDDIE Admin |
-| | Access & Security | Generate invitation links for new users | CEDDIE Admin |
-| | Authentication | Sign in to the admin portal | CEDDIE Admin |
-| **Tenant Management & Configuration (Tenant Admin Portal)** | User Management | Add and remove users | Tenant Admin |
-| | User Management | Assign roles to users | Tenant Admin |
-| | Branding | Brand tenant interface with custom visuals | Tenant Admin |
-| | Project Lifecycle | Create new projects within tenant | Tenant Admin |
-| | Project Lifecycle | View project details | Tenant Admin |
-| | Project Lifecycle | Update existing projects | Tenant Admin |
-| | Project Lifecycle | Delete unnecessary projects | Tenant Admin |
-| | Reporting | Export reports from projects | Tenant Admin |
-| | Authentication | Sign in and recover password | Tenant Admin |
-| **Project Design & Analysis (Tenant Designer Portal)** | Project Design | Manage project settings and progress | Tenant Designer |
-| | Project Design | Create questionnaires for data collection | Tenant Designer |
-| | Project Design | Add project details and metadata | Tenant Designer |
-| | Project Design | Select a role model from catalog | Tenant Designer |
-| | Analysis | Analyze collected results | Tenant Designer |
-| | Analysis | Generate reports for stakeholders | Tenant Designer |
-| | Research Integration | Integrate AI-powered algorithms | Tenant Designer |
-| **Training Process (Tenant Trainee Portal)** | User Access | Sign in, verify email, recover password | Tenant Trainee |
-| | Training | Complete gap analysis | Tenant Trainee |
-| | Training | Complete assigned questionnaires | Tenant Trainee |
-| | Training | Record audio for evaluation | Tenant Trainee |
-| | Training | Edit transcriptions for accuracy | Tenant Trainee |
-| | Evaluation | Track my results and progress | Tenant Trainee |
-| **Research & Evaluation (Tenant Researcher Portal)** | Observation | Access role catalog | Tenant Researcher |
-| | Observation | View training projects and results | Tenant Researcher |
-| | Automation | Use AI algorithms to process data | Tenant Researcher |
-
-# 🧭 User Story Map — CEDDIE Platform
-
 | **Activity** | **Epic** | **User Story** | **Priority** |
 |---------------|-----------|----------------|---------------|
 | **System Administration (CEDDIE Admin Portal)** | Authentication | As a CEDDIE Admin, I can sign in to the portal so that I can manage tenants and settings. | High |
@@ -87,33 +47,33 @@
 | **System Administration (CEDDIE Admin Portal)** | Sign in to CEDDIE admin portal. | High |
 | | Create tenants to onboard new organizations. | High |
 | | Generate invitation links for new organizations. | High |
+| | Generate invoices to handle billing. | High |
+| | Set tenant seats to define license limits. | High |
 | | Configure SSO/IDP to manage authentication. | Medium |
 | | Deactivate tenants to control access. | Medium |
 | | View tenant statistics for monitoring usage. | Medium |
-| | Generate invoices to handle billing. | High |
-| | Set tenant seats to define license limits. | High |
 | | Perform refunds when necessary. | Medium |
 | | Generate promo codes to provide discounts. | Low |
 | **Tenant Portal** | Sign in to Tenant Portal. | High |
-| | Recover the password. | Low |
-| | Add and remove users. | High |
-| | Generate invitation links for new users. | High |
-| | Assign roles to users. | High |
-| | Enable researcher role. | High |
-| | Brand tenant interface. | Medium |
-| | Create new projects (Admin role). | Low |
-| | View project details (Admin role). | Low |
-| | Update existing project information (Admin role). | Low |
-| | Delete projects (Admin role). | Low |
+| | Add and remove users (Admin role). | High |
+| | Generate invitation links for new users (Admin role). | High |
+| | Assign roles to users (Admin role). | High |
+| | Enable researcher role (Admin role). | High |
 | | Create, view, update and delete projects (Designer role). | High |
 | | Add project details (Designer role). | High |
 | | Create questionnaires for data collection (Designer role). | High |
 | | Select a role model from catalog (Designer role). | High |
 | | Integrate AI-powered algorithms (Designer role). | High |
 | | Analyze collected results (Designer role). | High |
-| | Export reports from projects (Designer role). | Medium |
 | | Complete gap analysis (Trainee role). | High |
-| | Record Audio for the answers (Trainee role). | Medium |
-| | Edit transcriptions for accuracy (Trainee role). | Medium |
 | | Track trainee results and progress (Trainee role). | High |
 | | View training projects and results (Researcher role). | High |
+| | Brand tenant interface (Admin role). | Medium |
+| | Export reports from projects (Designer role). | Medium |
+| | Record Audio for the answers (Trainee role). | Medium |
+| | Edit transcriptions for accuracy (Trainee role). | Medium |
+| | Recover the password. | Low |
+| | Create new projects (Admin role). | Low |
+| | View project details (Admin role). | Low |
+| | Update existing project information (Admin role). | Low |
+| | Delete projects (Admin role). | Low |
